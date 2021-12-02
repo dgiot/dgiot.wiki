@@ -116,7 +116,7 @@ wget -q https://gitee.com/dgiiot/dgiot/raw/master/dgiot_install.sh  && sh dgiot_
 
 ![logo更改.png](http://dgiot-1253666439.cos.ap-shanghai-fsi.myqcloud.com/shuwa_tech/zh/product/dgiot/product_presentation/logo%E6%9B%B4%E6%94%B9.png)
 
- ## 角色和用户
+ #### 角色和用户
 
  角色和用户之间的关系:角色（Role）是资源的拥有者以及传递者;用户（User）是角色的实例化.
  
