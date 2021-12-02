@@ -81,7 +81,7 @@ DG-IoT一站式物联网平台架构如下图：
 ### 安装部署
 1.服务器（例如阿里云服务器或者百度云服务器）
 ![0.png](http://dgiot-1253666439.cos.ap-shanghai-fsi.myqcloud.com/shuwa_tech/zh/manual/cloud/bushu/0.png)
-#### 2.复制粘贴网址https://github.com/dgiot/dgiot进入DG-IOT开源物联网平台
+2.复制粘贴网址https://github.com/dgiot/dgiot进入DG-IOT开源物联网平台
 ![2.png](http://dgiot-1253666439.cos.ap-shanghai-fsi.myqcloud.com/shuwa_tech/zh/manual/cloud/bushu/2.png)
 
  3.将页面向下滑至Installation and deployment处，复制此行代码
